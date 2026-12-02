@@ -49,9 +49,11 @@ See `REPRODUCIBILITY.md` before attempting the full workflow. Some live network-
 
 SushanAIDD is a computational prioritization workflow. Network associations, enrichment results, docking scores, and generated candidates are hypotheses for follow-up; they are not evidence of clinical efficacy, safety, or experimentally measured binding affinity.
 
-## License status
+## License
 
-The project authors must select and add a license for the original SushanAIDD source code before public release. DeepFrag2 is distributed under the MIT License; see `THIRD_PARTY_NOTICES.md`. Absence of a project license means no permission is granted to reuse the original SushanAIDD code beyond applicable law.
+The original SushanAIDD source code in this repository is licensed under the [MIT License](LICENSE).
+
+DeepFrag2 is distributed under its own MIT License; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Other third-party software and data services (RDKit, AutoDock Vina, Open Babel, Meeko, PDB2PQR, PROPKA, Biopython, RCSB PDB, PubChem, STRING, g:Profiler, TCMSP, SymMap, HerbiV) remain under their respective licenses and terms.
 
 ## Citation
 
