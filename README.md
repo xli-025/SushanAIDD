@@ -58,3 +58,7 @@ DeepFrag2 is distributed under its own MIT License; see [THIRD_PARTY_NOTICES.md]
 ## Citation
 
 Please cite the accompanying manuscript. Final journal citation and DOI should be added here when available.
+
+The SushanAIDD source code and reproducibility materials are permanently archived on Zenodo:
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24741490.svg)](https://doi.org/10.5281/zenodo.24741490)
