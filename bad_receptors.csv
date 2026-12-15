@@ -1,0 +1,7 @@
+target_gene,pdb_id,chain_id,structure_source,local_structure_file,cocrystal_ligand_id,notes
+MISSING_FILE,BAD,A,local_pdb,missing_file.pdb,BEN,missing file should fail
+MISSING_CHAIN,3PTB,,local_pdb,3ptb.pdb,BEN,blank chain should fail
+INVALID_CHAIN,3PTB,AA,local_pdb,3ptb.pdb,BEN,invalid chain id should fail
+NO_CHAIN,3PTB,Z,local_pdb,3ptb.pdb,BEN,chain not present should fail
+TOO_SHORT,TINY,A,local_pdb,tiny_receptor.pdb,,chain too short should fail
+

@@ -1,0 +1,10 @@
+REMARK  Minimal receptor for Vina smoke testing
+ATOM      1  C   REC A   1       4.000   0.000   0.000  0.00  0.00    +0.000 C
+ATOM      2  C   REC A   1      -4.000   0.000   0.000  0.00  0.00    +0.000 C
+ATOM      3  C   REC A   1       0.000   4.000   0.000  0.00  0.00    +0.000 C
+ATOM      4  C   REC A   1       0.000  -4.000   0.000  0.00  0.00    +0.000 C
+ATOM      5  C   REC A   1       0.000   0.000   4.000  0.00  0.00    +0.000 C
+ATOM      6  C   REC A   1       0.000   0.000  -4.000  0.00  0.00    +0.000 C
+TER
+END
+

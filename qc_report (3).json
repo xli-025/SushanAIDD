@@ -1,0 +1,49 @@
+{
+  "best_improvement_candidate": "cand_1303585682",
+  "best_improvement_kcal": -5.007,
+  "best_improvement_new_score": "-4.402",
+  "best_improvement_old_score": "-9.409",
+  "best_improvement_parent_ligand": "Luteolin; luteolin",
+  "best_improvement_status": "worse_than_parent",
+  "best_improvement_target_id": "AR",
+  "contract_version": "reverse_design_result.v2",
+  "deepfrag2_env_ok": true,
+  "enabled": true,
+  "errors": [],
+  "execution_mode": "production",
+  "generation_backends": [
+    "deepfrag2"
+  ],
+  "improvement_margin_kcal": 0.8,
+  "max_rounds": 3,
+  "max_seed_pairs": 3,
+  "module": "reverse_design_after_docking",
+  "n_accepted": 0,
+  "n_failed_results": 0,
+  "n_filtered_candidates": 30,
+  "n_production_results": 30,
+  "n_raw_candidates": 150,
+  "n_scoring_results": 30,
+  "n_seed_pairs": 3,
+  "n_simulation_results": 0,
+  "n_vina_jobs": 30,
+  "no_training": true,
+  "requested_generation_backend": "deepfrag2",
+  "scoring_engines": [
+    "vina"
+  ],
+  "simulation_output": "",
+  "stage_complete": true,
+  "status": "no_result",
+  "terminal_reason": "no_candidate_met_acceptance_threshold",
+  "terminal_state": "completed",
+  "valid_result": true,
+  "vina_score_cutoff": -6.0,
+  "warnings": [
+    "seed_001_AR_IQPNAANSBPBGFQ-UHFFFAOYSA-N:failed_optimization_or_no_accepted_candidate",
+    "max_total_vina_jobs_reached",
+    "seed_002_PPARG_LWTDZKXXJRRKDG-KXBFYZLASA-N:failed_optimization_or_no_accepted_candidate",
+    "max_total_vina_jobs_reached",
+    "seed_003_AR_REFJWTPEDVJJIY-UHFFFAOYSA-N:failed_optimization_or_no_accepted_candidate"
+  ]
+}

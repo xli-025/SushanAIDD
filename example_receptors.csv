@@ -1,0 +1,3 @@
+target_gene,pdb_id,chain_id,structure_source,local_structure_file,cocrystal_ligand_id,notes
+PRSS1,3PTB,A,local_pdb,3ptb.pdb,BEN,beta-trypsin benzamidine local fixture
+

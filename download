@@ -1,0 +1,30 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.log
+*.out
+*.pid
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.deepfrag2_env/
+results/
+artifacts/
+logs/
+webapp/certs/
+webapp/artifacts/
+webapp/logs/
+webapp/npflow_web.sqlite3*
+Network Pharmacology/config/generated/
+Network Pharmacology/results/
+Molecular Docking/results/
+Reverse Design/results/
